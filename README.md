@@ -17,5 +17,5 @@ This project is an Automatic Door System developed using Arduino.
 ## Simulation
 Developed using an online simulation platform.
 
-##Software
-Tinkercard
+## Software Used
+- Tinkercad
