@@ -19,3 +19,6 @@ Developed using an online simulation platform.
 
 ## Software Used
 - Tinkercad
+
+## Tinkercad Simulation
+(https://www.tinkercad.com/things/2FWanLrxEBE-automatic-door-system)
